@@ -10,7 +10,7 @@ class FavoritesStorage {
 
     await prefs.setStringList(
       'favorite_meals',
-      favoriteIds.toList(),
+      favoriteIds.toList()..sort(),
     );
   }
 
