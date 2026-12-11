@@ -5,7 +5,8 @@
 - **Name:** Saru Nim Bahadur
 - **Student ID:** 2024991201
 - **Project Name:** Recipe Explorer
-- **Framework:** Flutt
+- **App Name:** Menu
+- **Framework:** Flutter
 - **Flutter Version:** 3.47.3
 
 ## Project Description
