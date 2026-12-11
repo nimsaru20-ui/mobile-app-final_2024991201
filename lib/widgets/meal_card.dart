@@ -23,7 +23,17 @@ class MealCard extends StatelessWidget {
           meal.image,
           width: 85,
           height: 85,
-          fit: BoxFit.cover,
+          loadingBuilder: (context, child, loadingProgress) {
+  if (loadingProgress == null) return child;
+
+  return const SizedBox(
+    width: 85,
+    height: 85,
+    child: Center(
+      child: CircularProgressIndicator(strokeWidth: 2),
+    ),
+  );
+},
           errorBuilder: (context, error, stackTrace) {
             return const Icon(
               Icons.restaurant,
