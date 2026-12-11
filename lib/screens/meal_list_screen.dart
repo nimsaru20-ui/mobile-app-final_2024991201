@@ -113,12 +113,33 @@ class _MealListScreenState extends State<MealListScreen> {
                   ),
                 )
 
-              : meals.isEmpty
-                  ? const Center(
-                      child: Text(
-                        'No meals found in this category.',
-                      ),
-                    )
+            : meals.isEmpty
+    ? Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Icon(
+              Icons.restaurant_menu,
+              size: 60,
+              color: Colors.grey,
+            ),
+            const SizedBox(height: 15),
+            const Text(
+              'No meals found in this category.',
+              style: TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 15),
+            ElevatedButton.icon(
+              onPressed: loadMeals,
+              icon: const Icon(Icons.refresh),
+              label: const Text('Try Again'),
+            ),
+          ],
+        ),
+      )
 
                   : RefreshIndicator(
                       color: const Color(0xFFF28C78),
