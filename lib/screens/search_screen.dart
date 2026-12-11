@@ -75,14 +75,27 @@ class _SearchScreenState extends State<SearchScreen> {
               decoration: InputDecoration(
                 hintText: 'Search for a recipe...',
                 prefixIcon: const Icon(Icons.search),
-                suffixIcon: IconButton(
-                  icon: const Icon(Icons.arrow_forward),
-                  onPressed: searchMeals,
-                ),
+                suffixIcon: searchController.text.isNotEmpty
+    ? IconButton(
+        icon: const Icon(Icons.clear),
+        onPressed: () {
+          searchController.clear();
+          setState(() {
+            meals = [];
+            hasSearched = false;
+            errorMessage = '';
+          });
+        },
+      )
+    : IconButton(
+        icon: const Icon(Icons.arrow_forward),
+        onPressed: searchMeals,
+      ),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
                 ),
               ),
+		onChanged: (_) => setState(() {}),
               onSubmitted: (_) => searchMeals(),
             ),
           ),
