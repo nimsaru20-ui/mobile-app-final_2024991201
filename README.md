@@ -78,4 +78,5 @@ Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
 
 ## Project Repository
 
-[Recipe Explorer – GitHub Repository](https://github.com/hasbu07/mobile-app-final-2024791258)
+https://github.com/nimsaru/mobile-app-final_2024991201
+
